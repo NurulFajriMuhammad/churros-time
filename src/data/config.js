@@ -1,0 +1,18 @@
+// ==== Pengaturan toko: ubah di sini ====
+export const TOKO = {
+  nama: 'Churros Time',
+  slogan: 'Churros renyah, dicocol saus favoritmu',
+  deskripsi: 'Pesan churros online: Original, Coklat, Matcha, dan Tiramisu. Pesanan langsung terkirim ke WhatsApp.',
+  wa: '6281211958884', // format internasional tanpa + / 0 di depan
+  waTampil: '0812-1195-8884',
+};
+
+// Urutan grup & metode pembayaran. Ubah/hapus sesuai kebutuhan.
+// `info` tampil di bawah pilihan; nomor/rekening tujuan dikirim penjual lewat WhatsApp.
+export const BAYAR = [
+  { grup: 'Dompet digital', metode: ['DANA', 'GoPay', 'ShopeePay', 'OVO'] },
+  { grup: 'Bank digital', metode: ['SeaBank', 'Jago'] },
+  { grup: 'Transfer bank', metode: ['BCA', 'Mandiri', 'BRI', 'BNI', 'BSI'] },
+  { grup: 'Lainnya', metode: ['QRIS', 'Bayar di tempat (COD)'] },
+];
+export const INFO_BAYAR = 'Nomor/rekening tujuan akan dikirim penjual lewat WhatsApp setelah pesanan diterima.';
