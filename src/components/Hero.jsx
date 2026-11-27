@@ -12,7 +12,8 @@ export default function Hero() {
       <div className="hero-teks">
         <p className="lencana">Fresh digoreng · Renyah di luar, lembut di dalam</p>
         <h1 id="judul-hero">Churros <em>renyah</em>, dicocol saus favoritmu.</h1>
-        <p className="lead">Pilih Original, Coklat, Matcha, atau Tiramisu. Isi keranjang, lanjut pembayaran, dan pesananmu langsung terkirim ke WhatsApp {TOKO.nama}.</p>
+        {/* <p className="lead">Pilih Original, Coklat, Matcha, atau Tiramisu. Isi keranjang, lanjut pembayaran, dan pesananmu langsung terkirim ke WhatsApp {TOKO.nama}.</p> */}
+        <p className="lead">Churros adalah jajanan goreng khas Spanyol yang renyah di luar dan lembut di dalam. Pilih Original, Coklat, Matcha, atau Tiramisu, isi keranjang, dan pesananmu langsung terkirim ke WhatsApp {TOKO.nama}.</p>
         <div className="aksi-hero">
           <a className="btn utama" href="#menu">Pesan sekarang</a>
           <a className="btn kaca" href="#lihat">Lihat dalam 3D</a>

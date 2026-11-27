@@ -9,7 +9,7 @@ export default function Header() {
       <div className="topbar-in">
         <a className="merek" href="#atas" aria-label={`${TOKO.nama}, ke atas halaman`}><Logo /><span>{TOKO.nama}</span></a>
         <nav aria-label="Menu utama" className="nav">
-          <a href="#menu">Menu</a><a href="#lihat">Lihat 3D</a><a href="#cara">Cara pesan</a>
+          <a href="#menu">Menu</a><a href="#lihat">Lihat 3D</a><a href="#tentang">Tentang</a><a href="#cara">Cara pesan</a>
         </nav>
         <button type="button" className="tombol-keranjang" onClick={() => setTerbuka(true)}>
           <IkonKeranjang />

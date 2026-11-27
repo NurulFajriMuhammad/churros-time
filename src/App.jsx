@@ -9,6 +9,7 @@ import CaraPesan from './components/CaraPesan.jsx';
 import Footer from './components/Footer.jsx';
 import CartDialog from './components/CartDialog.jsx';
 import { useCart } from './hooks/useCart.jsx';
+import TentangChurros from './components/TentangChurros.jsx';
 
 function Isi() {
   useReveal();
@@ -23,6 +24,7 @@ function Isi() {
         <Marquee />
         <Menu />
         <Lihat3D />
+        <TentangChurros />
         <CaraPesan />
       </main>
       <Footer />
