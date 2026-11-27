@@ -1,11 +1,11 @@
 // ==== Pengaturan toko: ubah di sini ====
 export const TOKO = {
   nama: 'Churros Time',
-  pemilik: 'Nurul Fajri Muhammad',
+  pemilik: 'Kurnia Dwi Wahyu Amalia',
   slogan: 'Churros renyah, dicocol saus favoritmu',
   deskripsi: 'Pesan churros online: Original, Coklat, Matcha, dan Tiramisu. Pesanan langsung terkirim ke WhatsApp.',
-  wa: '6281211958884', // format internasional tanpa + / 0 di depan
-  waTampil: '0812-1195-8884',
+  wa: '6208812762344', // format internasional tanpa + / 0 di depan
+  waTampil: '0881-2762-344',
 };
 
 // Urutan grup & metode pembayaran. Ubah/hapus sesuai kebutuhan.
