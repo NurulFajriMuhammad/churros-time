@@ -1,7 +1,7 @@
 // ==== Pengaturan toko: ubah di sini ====
 export const TOKO = {
   nama: 'Churros Time',
-  pemilik: 'Kurnia Dwi Wahyu Amalia',
+  pemilik: 'Nurul Fajri Muhammad',
   slogan: 'Churros renyah, dicocol saus favoritmu',
   deskripsi: 'Pesan churros online: Original, Coklat, Matcha, dan Tiramisu. Pesanan langsung terkirim ke WhatsApp.',
   wa: '6208812762344', // format internasional tanpa + / 0 di depan
